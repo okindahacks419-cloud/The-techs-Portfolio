@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact The Techs student development team.">
+  <title>Contact Us | The Techs</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="./index.html"><span class="brand-mark">&lt;/&gt;</span><span>The Techs</span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <div class="nav-links">
+        <a href="./index.html">Home</a>
+        <a href="./about3.html">About</a>
+        <a class="active" href="./contact3.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Contact</span>
+          <h2>Let’s start a conversation.</h2>
+          <p>Reach out for collaboration, project questions or team information.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details">
+            <a class="contact-item" href="mailto:okindahackx@gmail.com">
+              <small>Email</small>
+              okindahackx@gmail.com
+            </a>
+            <a class="contact-item" href="tel:+254719222845">
+              <small>Phone</small>
+              +254 719 222 845
+            </a>
+            <div class="contact-item">
+              <small>County</small>
+              Kakamega, Kenya
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Enter your name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="field full">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="What would you like to discuss?">
+            </div>
+            <div class="field full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message" required></textarea>
+            </div>
+            <button class="button" type="submit">Send message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <strong>The Techs</strong>
+      <span>&copy; 2026 The Techs. All rights reserved.</span>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>
